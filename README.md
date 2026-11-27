@@ -1,0 +1,4 @@
+# Asia Super Yacht
+I developed the Asia Super Yacht website, a high-end platform designed to showcase luxury superyacht services across Asia. The frontend is built using React, Material-UI, Bootstrap, and other modern libraries, ensuring a sleek, responsive, and visually appealing user experience. I integrated the GoHighLevel (GHL) Contact Create API, allowing seamless lead capture whenever users submit the Contact Us form. The backend is powered by Laravel with MySQL and Eloquent, providing a robust, optimized, and scalable architecture for managing data efficiently. By implementing best practices in database optimization and API integration, I ensured smooth performance and reliability. This project enhances customer engagement, streamlines lead management, and delivers a premium digital experience aligned with the luxury brand's vision.
+
+![asia-super-yacht](https://github.com/user-attachments/assets/dcb0a357-d9b9-4095-a024-40dc4d67afde)
